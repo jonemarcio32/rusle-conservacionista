@@ -1,0 +1,12 @@
+[general]
+name=RUSLE Conservacionista
+qgisMinimumVersion=3.28
+description=Planejamento de conservação de solo com cordões e canais de vegetação permanente (Lombardi Neto, D8 e RUSLE).
+version=1.0.16
+author=Jonemarcio G. Ribeiro (ATTO Sementes)
+email=contato@attosementes.com.br
+about=Gera cordões de contorno suavizados, talvegues vegetados (D8), cenários conservacionistas, cálculos RUSLE, GeoPackage consolidado e 10 mapas técnicos em 250 DPI.
+category=Analysis
+hasProcessingProvider=yes
+icon=resources/icon.png
+tags=rusle,conservacao,solo,d8,talvegue,cordoes,vegetacao,agricultura

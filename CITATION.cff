@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Se você utilizar este software, por favor cite-o conforme abaixo."
+type: software
+title: "RUSLE Conservacionista: Plugin QGIS para planejamento de conservação de solo com cordões de vegetação permanente"
+version: 1.0.16
+date-released: 2026-12-14
+license: GPL-3.0
+repository-code: "https://github.com/jonemarcio/rusle-conservacionista"
+authors:
+  - family-names: Ribeiro
+    given-names: Jonemarcio G.
+    email: jonemarcio.gomes@attosementes.com.br
+    affiliation: "ATTO Sementes (Grupo ATTO)"
+    city: "Alto Garças"
+    region: "Mato Grosso"
+    country: BR
+keywords:
+  - RUSLE
+  - soil conservation
+  - vegetation contour lines
+  - D8 flow direction
+  - Lombardi Neto
+  - QGIS plugin
+  - precision agriculture
+  - erosion modeling
+  - talweg detection
+  - Brazilian Cerrado
+abstract: >-
+  Plugin QGIS para planejamento automatizado de conservação do solo,
+  integrando a Equação Universal de Perda de Solo Revisada (RUSLE),
+  espaçamento de Lombardi Neto e algoritmo hidrológico D8.
+  Gera cordões de vegetação permanente suavizados (compatíveis com
+  piloto automático), talvegues vegetados com detecção de confluências,
+  classificação de zonas de declividade e cálculo RUSLE completo.
+  Alternativa operacional aos terraços físicos para agricultura
+  mecanizada em larga escala no Cerrado brasileiro.
