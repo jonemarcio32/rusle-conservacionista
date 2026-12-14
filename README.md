@@ -280,6 +280,6 @@ Este projeto é licenciado sob a [GNU General Public License v3.0](LICENSE).
 ## Autor
 
 **Jonemarcio G. Ribeiro**
-Superintendente de Agricultura Digital — ATTO Sementes (Grupo ATTO)
+Supervisor de Agricultura Digital — ATTO Semente
 Alto Garças, Mato Grosso, Brasil
 📧 jonemarcio.gomes@attosementes.com.br
